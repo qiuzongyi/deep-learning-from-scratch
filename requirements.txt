@@ -1,0 +1,21 @@
+
+# uv pip install
+
+# 基础打包与分发工具
+pip>=23.0
+setuptools>=65.0.0
+wheel>=0.40.0
+
+# Jupyter Notebook 核心
+notebook==6.5.7
+
+# 说明：Pycharm2024 启动 jupyter notebook，依然报错
+# 升级IDEA，或使用 Web：uv run jupyter notebook
+
+# 基础核心环境
+ipython>=8.0.0,<8.19.0
+ipykernel>=6.0.0,<6.30.0
+
+# 核心依赖
+numpy>=1.20.0,<2.0.0
+matplotlib>=3.5.0,<3.8.0
